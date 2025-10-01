@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="description"
+        content="Encuentra la mejor informacion con respecto a la musica incluyendo artistas,generos musicales y canciones">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SoundWave</h1>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#features">Explorar</a>
+            <a href="#genres">Géneros</a>
+        </nav>
+        <div>
+            <a href="#">Registrarse</a>
+            <a href="#">Iniciar Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Descubre el Universo de la Música</h1>
+            <p>Únete a la comunidad más grande de artistas, explora nuevos géneros y encuentra las canciones que
+                marcarán tu vida.</p>
+            <form role="search">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                    <path d="M21 21l-6 -6" />
+                </svg>
+                <input type="text" placeholder="Buscar Artistas, Géneros, Canciones...">
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <section id="features" class="container features">
+            <header>
+                <h2>¿Por qué SoundWave?</h2>
+                <p>Somos más que una plataforma de música. Somos el epicentro de la creatividad, un espacio diseñado
+                    para que artistas y fans conecten de una forma única y vibrante.</p>
+            </header>
+            <footer>
+                <article>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-music">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                        <path d="M13 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                        <path d="M9 17v-13h10v13" />
+                        <path d="M9 8h10" />
+                    </svg>
+                    <h3>Un Catálogo Infinito</h3>
+                    <p>Explora millones de canciones, desde los grandes éxitos hasta las joyas ocultas del underground.
+                        Siempre hay algo nuevo por descubrir.</p>
+                </article>
+                <article>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-wave-sine">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                        <path d="M21 12h-2c-.89 -4.23 -4.02 -7 -8 -7s-7.11 2.77 -8 7h-2"></path>
+                    </svg>
+                    <h3>Calidad de Sonido Superior</h3>
+                    <p>Sumérgete en una experiencia auditiva inigualable con audio de alta fidelidad. Siente cada nota
+                        como si estuvieras en el estudio.</p>
+                </article>
+                <article>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-users">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                        <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path>
+                        <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        <path d="M21 21v-2a4 4 0 0 0 -3 -3.85"></path>
+                    </svg>
+                    <h3>Conecta con Artistas</h3>
+                    <p>Sigue a tus artistas favoritos, descubre sus procesos creativos y sé el primero en enterarte de
+                        sus nuevos lanzamientos y eventos.</p>
+                </article>
+            </footer>
+        </section>
+
+        <!-- Nueva Sección: Artistas Destacados -->
+        <section class="container featured-artists">
+            <h2>Artistas Destacados</h2>
+            <div class="artist-grid">
+                <div class="artist-card">
+                    <img src="https://placehold.co/150x150/ff5f6d/ffffff?text=Zoe" alt="Artista Destacado 1">
+                    <h3>Zoé</h3>
+                </div>
+                <div class="artist-card">
+                    <img src="https://placehold.co/150x150/4facfe/ffffff?text=Daft+Punk" alt="Artista Destacado 2">
+                    <h3>Daft Punk</h3>
+                </div>
+                <div class="artist-card">
+                    <img src="https://placehold.co/150x150/f093fb/ffffff?text=Billie+E" alt="Artista Destacado 3">
+                    <h3>Billie Eilish</h3>
+                </div>
+                <div class="artist-card">
+                    <img src="https://placehold.co/150x150/43e97b/ffffff?text=Gorillaz" alt="Artista Destacado 4">
+                    <h3>Gorillaz</h3>
+                </div>
+                <div class="artist-card">
+                    <img src="https://placehold.co/150x150/fa709a/ffffff?text=Rosalia" alt="Artista Destacado 5">
+                    <h3>Rosalía</h3>
+                </div>
+                <div class="artist-card">
+                    <img src="https://placehold.co/150x150/622774/ffffff?text=The+Weeknd" alt="Artista Destacado 6">
+                    <h3>The Weeknd</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva Sección: Playlists -->
+        <section class="container playlists">
+            <h2>Playlists para Ti</h2>
+            <div class="playlist-scroller">
+                <div class="playlist-card">
+                    <img src="https://placehold.co/220x220/330867/ffffff?text=Éxitos+Indie" alt="Portada de Playlist 1">
+                    <div class="info">
+                        <h4>Éxitos Indie</h4>
+                        <p>Lo mejor del rock alternativo y el indie pop.</p>
+                    </div>
+                </div>
+                <div class="playlist-card">
+                    <img src="https://placehold.co/220x220/30CFD0/0D0D2B?text=Electrónica" alt="Portada de Playlist 2">
+                    <div class="info">
+                        <h4>Electronic Flow</h4>
+                        <p>Beats para concentrarte y dejarte llevar.</p>
+                    </div>
+                </div>
+                <div class="playlist-card">
+                    <img src="https://placehold.co/220x220/c43ad6/ffffff?text=Clásicos" alt="Portada de Playlist 3">
+                    <div class="info">
+                        <h4>Clásicos del Rock</h4>
+                        <p>Los himnos que definieron generaciones.</p>
+                    </div>
+                </div>
+                <div class="playlist-card">
+                    <img src="https://placehold.co/220x220/ff5f6d/ffffff?text=Pop+Actual" alt="Portada de Playlist 4">
+                    <div class="info">
+                        <h4>Pop Actual</h4>
+                        <p>Las canciones que están sonando ahora mismo.</p>
+                    </div>
+                </div>
+                <div class="playlist-card">
+                    <img src="https://placehold.co/220x220/4facfe/ffffff?text=Jazz+Vibes" alt="Portada de Playlist 5">
+                    <div class="info">
+                        <h4>Jazz Vibes</h4>
+                        <p>Perfecto para una noche tranquila y elegante.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva Sección: Géneros -->
+        <section id="genres" class="container genres">
+            <h2>Explora Géneros</h2>
+            <div class="genre-grid">
+                <div class="genre-card">Rock</div>
+                <div class="genre-card">Electrónica</div>
+                <div class="genre-card">Pop</div>
+                <div class="genre-card">Hip Hop</div>
+                <div class="genre-card">Latina</div>
+                <div class="genre-card">Indie</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <small>
+            &copy; 2024 SoundWave. Todos los derechos reservados. Creado con pasión para los amantes de la música.
+        </small>
+    </footer>
+
+</body>
+
+</html>
