@@ -1,0 +1,290 @@
+:root {
+  --color-background-start: #0d0d2b;
+  --color-background-mid: #330867;
+  --color-accent-primary: #30cfd0;
+  --color-accent-secondary: #c43ad6;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a9a8c9;
+  --color-glass-bg: rgba(22, 22, 43, 0.6);
+  --color-like-active: #ff5f6d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--color-text-primary);
+  background: linear-gradient(
+    -45deg,
+    var(--color-background-start),
+    var(--color-background-mid),
+    var(--color-accent-primary),
+    var(--color-accent-secondary)
+  );
+  background-size: 400% 400%;
+  animation: gradientWave 20s ease infinite;
+  overflow-x: hidden;
+}
+
+@keyframes gradientWave {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* --- ESTILOS GENERALES Y UTILIDADES --- */
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+h3 {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+p {
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+/* --- HEADER (Consistente con la página principal) --- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+  background: rgba(
+    22,
+    22,
+    43,
+    0.5
+  ); /* Ligeramente diferente para diferenciar */
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(
+    90deg,
+    var(--color-accent-primary),
+    var(--color-text-primary)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header nav a,
+header div a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 400;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover,
+header div a:hover {
+  color: var(--color-text-primary);
+}
+
+header div a:last-child {
+  background: linear-gradient(
+    90deg,
+    var(--color-accent-primary),
+    var(--color-accent-secondary)
+  );
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  color: var(--color-text-primary);
+  transition: transform 0.3s ease;
+}
+header div a:last-child:hover {
+  transform: scale(1.05);
+}
+
+/* --- NUEVO DISEÑO PARA LA SECCIÓN DE GÉNEROS --- */
+.genres-page-intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.genre-card {
+  background: var(--color-glass-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.genre-card:before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.genre-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.genre-card:hover:before {
+  opacity: 0.15;
+  transform: scale(1.5);
+}
+
+/* Colores de fondo para el efecto hover */
+.genre-card:nth-child(1):before {
+  background: #ff5f6d;
+}
+.genre-card:nth-child(2):before {
+  background: #4facfe;
+}
+.genre-card:nth-child(3):before {
+  background: #f093fb;
+}
+.genre-card:nth-child(4):before {
+  background: #43e97b;
+}
+.genre-card:nth-child(5):before {
+  background: #fa709a;
+}
+.genre-card:nth-child(6):before {
+  background: #622774;
+}
+.genre-card:nth-child(7):before {
+  background: #00c6ff;
+}
+.genre-card:nth-child(8):before {
+  background: #f7971e;
+}
+.genre-card:nth-child(9):before {
+  background: #a8ff78;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.like-btn {
+  background: none;
+  border: 1px solid var(--color-text-secondary);
+  color: var(--color-text-secondary);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.like-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  transition: fill 0.3s ease, transform 0.3s ease;
+}
+
+.like-btn.liked {
+  background: var(--color-like-active);
+  border-color: var(--color-like-active);
+  color: var(--color-text-primary);
+}
+
+.like-btn.liked svg {
+  fill: currentColor;
+  transform: scale(1.1);
+}
+
+.btn-more {
+  background: linear-gradient(
+    90deg,
+    var(--color-accent-primary),
+    var(--color-accent-secondary)
+  );
+  color: var(--color-text-primary);
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-more:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px var(--color-accent-primary);
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 1rem 5%;
+  }
+  header nav {
+    margin: 0.5rem 0;
+  }
+  .container {
+    padding: 3rem 1rem;
+  }
+  .genre-grid {
+    grid-template-columns: 1fr;
+  }
+}
