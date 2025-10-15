@@ -1,0 +1,52 @@
+[
+    {
+        "id": "1",
+        "nombreGenero": "Rock",
+        "descripcionGenero": "Un género enérgico definido por guitarras eléctricas, baterías potentes y letras rebeldes que ha evolucionado desde los años 50."
+    },
+    {
+        "id": "2",
+        "nombreGenero": "Pop",
+        "descripcionGenero": "Música popular caracterizada por melodías pegadizas, estructuras simples y un enfoque en temas de amor y vida cotidiana, a menudo orientada a un público amplio."
+    },
+    {
+        "id": "3",
+        "nombreGenero": "Hip Hop",
+        "descripcionGenero": "Un género cultural y musical que surgió en el Bronx, Nueva York. Se define por el rap (canto rítmico), el *DJing*, el *break dance* y el arte del grafiti."
+    },
+    {
+        "id": "4",
+        "nombreGenero": "Electrónica",
+        "descripcionGenero": "Música creada con instrumentos y tecnología electrónica. Abarca subgéneros como *Techno*, *House*, *Trance* y *Drum and Bass*, ideal para fiestas y clubes."
+    },
+    {
+        "id": "5",
+        "nombreGenero": "Jazz",
+        "descripcionGenero": "Originado en las comunidades afroamericanas de Nueva Orleans. Se caracteriza por la improvisación, los ritmos sincopados y el uso de la escala de *blues*."
+    },
+    {
+        "id": "6",
+        "nombreGenero": "Clásica",
+        "descripcionGenero": "Música artística occidental que abarca un amplio período desde el Medievo hasta la época contemporánea. Destaca por su complejidad formal y orquestación."
+    },
+    {
+        "id": "7",
+        "nombreGenero": "Reggaetón",
+        "descripcionGenero": "Género bailable que fusiona música de Jamaica (*Dancehall*) con ritmos de América Latina. Se popularizó a principios de los 2000 y se basa en un ritmo repetitivo llamado *dembow*."
+    },
+    {
+        "id": "8",
+        "nombreGenero": "Salsa",
+        "descripcionGenero": "Un género bailable de origen cubano y puertorriqueño, desarrollado en Nueva York. Combina elementos de *Son Cubano*, *Mambo*, *Jazz* y otros ritmos caribeños."
+    },
+    {
+        "id": "9",
+        "nombreGenero": "Indie",
+        "descripcionGenero": "Música producida independientemente de los sellos discográficos comerciales principales. Se enfoca en la experimentación y la autenticidad artística."
+    },
+    {
+        "id": "10",
+        "nombreGenero": "Country",
+        "descripcionGenero": "Género popular originario del sur de Estados Unidos. Combina baladas y melodías de danza con instrumentación tradicional como la guitarra acústica, el banjo y el violín."
+    }
+]
